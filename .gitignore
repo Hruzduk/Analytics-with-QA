@@ -1,0 +1,14 @@
+# Data files (too large for GitHub)
+data/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude
+.claude/
